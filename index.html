@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCash Remit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #eef4ef;
+      --panel: #ffffff;
+      --ink: #0f1611;
+      --muted: #446050;
+      --brand: #0b8f4d;
+      --brand-dark: #056336;
+      --accent: #25d366;
+      --topbar: #111111;
+      --ring: rgba(11, 143, 77, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Outfit", sans-serif;
+      background: radial-gradient(circle at 15% 0%, #dceede 0, var(--bg) 40%, #e6eee7 100%);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      background: var(--topbar);
+      color: #fff;
+      text-align: center;
+      padding: 9px 10px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      font-size: 0.95rem;
+    }
+
+    .header {
+      background: linear-gradient(120deg, var(--brand-dark), var(--brand));
+      color: #fff;
+      text-align: center;
+      padding: 32px 16px;
+      box-shadow: 0 12px 30px rgba(5, 99, 54, 0.3);
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+      letter-spacing: 1.2px;
+    }
+
+    .header p {
+      margin: 8px 0 0;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    .container {
+      width: min(1120px, 92vw);
+      margin: 26px auto 30px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .section {
+      background: var(--panel);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 8px 22px rgba(20, 40, 27, 0.09);
+      border: 1px solid var(--ring);
+      text-align: center;
+    }
+
+    .hero h2,
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.3rem, 3.2vw, 1.9rem);
+    }
+
+    .rate {
+      color: var(--brand);
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      font-weight: 800;
+      margin: 8px 0 14px;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, #1eb856, var(--accent));
+      color: #fff;
+      padding: 13px 18px;
+      text-decoration: none;
+      border-radius: 10px;
+      display: inline-block;
+      font-weight: 700;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 10px 20px rgba(37, 211, 102, 0.33);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(37, 211, 102, 0.4);
+    }
+
+    .hero img {
+      margin-top: 14px;
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .box {
+      background: #f9fcf9;
+      border-radius: 12px;
+      padding: 12px;
+      border: 1px solid #deece1;
+    }
+
+    .box img {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .box p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 22px 12px;
+      margin-top: 20px;
+    }
+
+    .footer p {
+      margin: 4px 0;
+    }
+
+    @media (min-width: 700px) {
+      .grid.two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .grid.three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .section {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">🔥 Today Rate: 1 SAR = 36.96 BDT TAKA</div>
+
+  <header class="header">
+    <h1>NCASH REMIT</h1>
+    <p>International Money Exchange</p>
+  </header>
+
+  <main class="container">
+    <section class="section hero">
+      <h2>Send Money from Saudi 🇸🇦 to Bangladesh 🇧🇩</h2>
+      <p>Fast • Secure • Trusted</p>
+      <p class="rate">1 SAR = 36.96 BDT TAKA</p>
+      <a href="https://wa.me/966548653816" class="btn">WhatsApp Now</a>
+      <img src="images/hero-office.jpg" alt="NCash office" />
+    </section>
+
+    <section class="section">
+      <h2>Easy App System</h2>
+      <div class="grid two">
+        <div class="box">
+          <img src="images/app-home.jpg" alt="App home dashboard" />
+          <p>App Home Dashboard</p>
+        </div>
+        <div class="box">
+          <img src="images/app-mfs.jpg" alt="MFS transfer screen" />
+          <p>MFS Transfer</p>
+        </div>
+        <div class="box">
+          <img src="images/app-bank.jpg" alt="Bank transfer screen" />
+          <p>Bank Transfer</p>
+        </div>
+        <div class="box">
+          <img src="images/app-history.jpg" alt="Transaction history screen" />
+          <p>Transaction History</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Secure Payment</h2>
+      <div class="grid">
+        <div class="box">
+          <img src="images/secure-payment.jpg" alt="Secure payment" />
+          <p>100% Secure Payment System</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Licensed &amp; Trusted</h2>
+      <div class="grid">
+        <div class="box">
+          <img src="images/license.jpg" alt="Saudi Central Bank License" />
+          <p>Saudi Central Bank License</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Company Trust</h2>
+      <div class="grid three">
+        <div class="box">
+          <img src="images/business.jpg" alt="Business proof" />
+          <p>Business Proof</p>
+        </div>
+        <div class="box">
+          <img src="images/saudi-license.jpg" alt="Saudi legal document" />
+          <p>Saudi Legal Document</p>
+        </div>
+        <div class="box">
+          <img src="images/vat.jpg" alt="VAT certificate" />
+          <p>VAT Certificate</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Transaction Proof</h2>
+      <div class="grid three">
+        <div class="box">
+          <img src="images/payment-success.jpg" alt="Payment successful" />
+          <p>Payment Successful</p>
+        </div>
+        <div class="box">
+          <img src="images/transaction-receipt.jpg" alt="Transaction receipt" />
+          <p>Receipt Proof</p>
+        </div>
+        <div class="box">
+          <img src="images/bank-transfer-proof.jpg" alt="Bank transfer proof" />
+          <p>Bank Transfer</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Start Now</h2>
+      <a href="https://wa.me/966548653816?text=Hello%20I%20want%20to%20send%20money" class="btn">Send Money</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>NCash Remit</p>
+    <p>WhatsApp: +966548653816</p>
+  </footer>
+</body>
+</html>
